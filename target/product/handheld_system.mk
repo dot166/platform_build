@@ -144,3 +144,7 @@ endif
 PRODUCT_PACKAGES += framework-audio_effects.xml
 
 # LINT.ThenChange(/target/product/generic/Android.bp)
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.carrier?=unknown \
+    ro.config.notification_sound?=Argon.ogg \
+    ro.config.alarm_alert?=Hassium.ogg
